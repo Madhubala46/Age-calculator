@@ -29,3 +29,7 @@
     .input-box{flex-direction: column; padding: 15px 0; width: 90%;}
     .input-box input{padding: 14px 2px; margin: 10px 0 40px 0;}
 }
+
+@media screen {
+    
+}
