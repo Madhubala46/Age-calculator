@@ -38,7 +38,8 @@
                 m3 = 11;
                 y3--;
              }
-             result.innerHTML = `you are ${y3} years, ${m3} months, ${d3} days old `;
+             result.innerHTML = `<span style="color:yellow;">You are ${y3} years, ${m3} months, ${d3} days old</span>`;
+              userInput.value = "";
              
         }
 
